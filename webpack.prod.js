@@ -11,7 +11,12 @@ module.exports = {
   },
   plugins: [
     new HtmlWebpackPlugin({
+      filename: "index.html",
       template: "./src/template.html",
+    }),
+    new HtmlWebpackPlugin({
+      filename: "v1/index.html",
+      template: "./src/v1/template.html",
     }),
   ],
   module: {

@@ -39,3 +39,11 @@ h1 {
 .hour-item > :nth-child(2) {
   font-size: 2rem;
 }
+
+/* Credit */
+
+.credit {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}

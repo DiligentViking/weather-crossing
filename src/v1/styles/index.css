@@ -1,0 +1,49 @@
+/* *,
+::after,
+::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} */
+
+* {
+  box-sizing: border-box;
+}
+
+h1 {
+  background-color: yellow;
+  border-radius: 50%;
+  width: fit-content;
+  margin-left: -8px;
+  padding: 8px;
+}
+
+.hour-bar {
+  background-color: skyblue;
+  padding: 5px;
+  height: 80px;
+  margin: 10px -8px;
+  display: flex;
+  position: relative;
+}
+
+.hour-item {
+  font-size: 0.875rem;
+  text-align: center;
+  width: fit-content;
+  position: absolute;
+  right: 5px;
+  transition: translate 2s ease;
+}
+
+.hour-item > :nth-child(2) {
+  font-size: 2rem;
+}
+
+/* Credit */
+
+.credit {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
